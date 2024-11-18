@@ -1,12 +1,24 @@
-Welcome to the manifesto-of-interdependence wiki! Outlined are points to be carved out in the future to further materialize this manifesto.
+Welcome to the manifesto-of-interdependence wiki! Outlined are points to be carved out in the future to further materialize this manifesto. These are based on comparison with similar works (see further below).
 
-* Integrating Ecological Awareness: Address how our interdependence extends to the environment and the importance of ecological sustainability.
-* Exploring Spiritual Dimensions: Incorporate spiritual or existential perspectives to deepen the understanding of interdependence.
-* Proposing Practical Solutions: Offer concrete strategies or frameworks for reconciling individual and collective interests.
-* Analyzing Historical Context: Discuss how historical and socio-economic factors have contributed to current societal divisions.
-* Addressing Power Structures: Examine how power dynamics and social hierarchies impact the relationship between the individual and the collective.
-* Considering Globalization Effects: Reflect on how technology and globalization shape our interconnected world.
-* Establishing Ethical Principles: Define the moral values that should underpin the recognition of mutual dependence.
-* Emphasizing Personal Growth: Highlight the importance of individual self-awareness and transformation in overcoming collective issues.
-* Including Diverse Philosophies: Bring in perspectives from various cultural traditions to enrich the manifesto’s universality.
-* Ending with a Call to Action: Encourage readers to actively participate in fostering interdependence through specific actions.
+* **Integrating Ecological Awareness**: Address how our interdependence extends to the environment and the importance of ecological sustainability**.
+* **Exploring Spiritual Dimensions**: Incorporate spiritual or existential perspectives to deepen the understanding of interdependence.
+* **Proposing Practical Solutions**: Offer concrete strategies or frameworks for reconciling individual and collective interests.
+* **Analyzing Historical Context**: Discuss how historical and socio-economic factors have contributed to current societal divisions.
+* **Addressing Power Structures**: Examine how power dynamics and social hierarchies impact the relationship between the individual and the collective.
+* **Considering Globalization Effects**: Reflect on how technology and globalization shape our interconnected world.
+* **Establishing Ethical Principles**: Define the moral values that should underpin the recognition of mutual dependence.
+* **Emphasizing Personal Growth**: Highlight the importance of individual self-awareness and transformation in overcoming collective issues.
+* **Including Diverse Philosophies**: Bring in perspectives from various cultural traditions to enrich the manifesto’s universality.
+* **Ending with a Call to Action**: Encourage readers to actively participate in fostering interdependence through specific actions.
+
+---
+1. **“Declaration of Interdependence” by David Suzuki Foundation (1992)**: This declaration emphasizes the interconnectedness of all life on Earth and calls for sustainable practices that honor this interdependence. It highlights how individual actions impact the collective well-being of the planet.
+2. **“I and Thou” by Martin Buber (1923)**: Buber explores the fundamental relationships between individuals and others, proposing that true existence is found in relationships characterized by mutual respect and recognition. This work delves into how individuals and the collective are intrinsically linked.
+3. **Ubuntu Philosophy**: Originating from various African traditions, Ubuntu encapsulates the idea that “I am because we are.” It emphasizes communal relationships and the notion that individual identity is shaped by the collective, highlighting mutual dependence and shared humanity.
+4. **“The Ecology of Freedom” by Murray Bookchin (1982)**: Bookchin discusses the interdependence between society and the natural world, advocating for a social ecology that recognizes the interconnectedness of all forms of life. He critiques hierarchical structures that separate individuals from the collective.
+5. **“The Phenomenology of Spirit” by G.W.F. Hegel (1807)**: Hegel introduces the concept of the dialectical process, where the self and the other are in constant interaction. He suggests that individual self-consciousness arises through recognition by others, emphasizing mutual dependence for self-realization.
+6. **“An Integral Vision for a World Gone Slightly Mad” by Ken Wilber**: Wilber’s integral theory seeks to harmonize individual and collective perspectives across different dimensions of reality. He proposes a framework that transcends polarizing viewpoints by integrating them into a cohesive whole.
+7. **“The Social Contract” by Jean-Jacques Rousseau (1762)**: Rousseau explores how individuals can unite to form a collective body that represents the general will, balancing individual freedom with collective responsibility. While focusing on political structures, it touches on the necessity of mutual dependence.
+8. **“The Global Brain: The Awakening Earth in a New Century” by Peter Russell (1983)**: Russell discusses the idea of humanity functioning as a single organism, with each individual acting as a part of a global consciousness. He emphasizes the increasing interdependence facilitated by technological advancements.
+9. **“The Commons: A Manifesto” by Guy Standing (2019)**: Standing advocates for the protection and revival of common resources, arguing that the well-being of individuals is tied to the collective management of shared assets. He highlights the dangers of extreme individualism on communal wealth.
+10. **Buddhist Philosophy on Interdependence**: Concepts like “Pratītyasamutpāda” (dependent origination) in Buddhism explain how all phenomena arise in dependence upon multiple causes and conditions. This philosophical approach underscores the interconnectedness of all aspects of existence.
